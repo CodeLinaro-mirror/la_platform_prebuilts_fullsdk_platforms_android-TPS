@@ -1,0 +1,13 @@
+drops {
+  android_build_drop {
+    build_id: "9380052"
+    target: "sdk"
+    source_file: "sdk-repo-linux-platforms-9380052.zip"
+  }
+  dest_file: "sdk-repo-linux-platforms-9380052.zip"
+  version: ""
+  version_group: "AndroidX"
+  git_project: "platform/prebuilts/fullsdk/platforms/android-TPS"
+  git_branch: "master"
+  transform: TRANSFORM_UNZIP
+}
